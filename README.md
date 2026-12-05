@@ -1,4 +1,4 @@
-# ReUse – Intelligent Second-Hand Marketplace (TP 1 – Développement Mobile)
+# ReUse – Intelligent Second-Hand Marketplace (TP2 et TP3 – Développement Mobile)
 
 Projet Android Studio (**Empty Views Activity · Java · XML**), `minSdk 26`, `compileSdk 34`.
 Les interfaces reprennent le design du PDF « Interfaces de l'application ReUse », avec un thème **indigo / orange**
